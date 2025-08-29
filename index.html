@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Service</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="flex justify-between p-4 bg-white">
+        <div class="flex items-center ">
+            <img class="h-8 w-8" src="assets/logo.png" alt="">
+            <h2 class="font-bold ml-3 text-[#006747]">Emergnecy <br> Hotline</h2>
+        </div>
+        <div class="flex gap-3">
+            <div class="flex items-center gap-3 bg-[rgba(65,255,107,0.1)] pr-4 pl-4 pt-2 pb-2 rounded-full">
+                <h2 id="heart-count">0</h2>
+                <img class="w-6 h-6" src="assets/heart.png" alt="">
+            </div>
+            <div class="flex items-center gap-3 bg-[rgba(65,255,107,0.1)] pr-4 pl-4 pt-2 pb-2 rounded-full">
+                <h2 id="coins">100</h2>
+                <img class="w-6 h-6" src="assets/coin.png" alt="">
+            </div>
+            <div class="flex items-center bg-[#00A63E] pr-4 pl-4 pt-2 pb-2 rounded-full">
+                <h2 class="text-white"><span id="copied-items">0</span> Copy</h2>
+            </div>
+        </div>
+    </nav>
+    <section class="flex flex-col justify-center items-center banner bg-[linear-gradient(90deg,#013223,#006747,#013223)] p-4">
+        <img class="h-24 w-24" src="assets/logo-dark.png" alt="">
+        <h2 class="text-white font-bold text-[40px]">Emergency Service Directory</h2>
+        <p class="text-white text-[16px]">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+    </section>
+    <section class="flex main gap-5 p-8 shadow-md shadow-slate-300">
+        <div class="w-[70%] grid grid-cols-3 gap-4">
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-red-200 rounded-md">
+                        <img class="w-6 h-6" src="assets/ambulance.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Ambulance Number</h2>
+                <p class="text-sm font-light mt-2">Call ambulance now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Ambulance</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-green-200 rounded-md">
+                        <img class="w-6 h-6" src="assets/police.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Police Number</h2>
+                <p class="text-sm font-light mt-2">Call Police now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Police</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class=" call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-red-200 rounded-md">
+                        <img class="w-6 h-6" src="assets/fire-service.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Fire Service</h2>
+                <p class="text-sm font-light mt-2">Call Fire Service</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Fire</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class=" call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-blue-200 rounded-md">
+                        <img class="w-6 h-6" src="assets/emergency.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Emergency Number</h2>
+                <p class="text-sm font-light mt-2">Call emergency now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Emergency</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-red-200 rounded-md">
+                        <img class="w-6 h-6" src="assets/Bangladesh-Railway.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">BD-Railway Number</h2>
+                <p class="text-sm font-light mt-2">Call Rail now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Railway</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-yellow-200 rounded-md">
+                        <img class="w-6 h-6" src="assets/brac.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Brac Number</h2>
+                <p class="text-sm font-light mt-2">Call Brac now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Brac</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-red-300 rounded-md">
+                        <img class="w-6 h-6" src="assets/ambulance.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Ambulance Number</h2>
+                <p class="text-sm font-light mt-2">Call ambulance now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Ambulance</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-red-300 rounded-md">
+                        <img class="w-6 h-6" src="assets/ambulance.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Ambulance Number</h2>
+                <p class="text-sm font-light mt-2">Call ambulance now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Ambulance</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            <div class="card rounded-lg bg-white shadow-slate-200 shadow-md p-10 ">
+                <div class="icon flex justify-between items-center">
+                    <div class="p-2 bg-red-300 rounded-md">
+                        <img class="w-6 h-6" src="assets/ambulance.png" alt="">
+                    </div>
+                    <i class="fa-regular fa-heart heart-change"></i>
+                </div>
+                <h2 class="text-xl font-bold">Ambulance Number</h2>
+                <p class="text-sm font-light mt-2">Call ambulance now</p>
+                <h2 class="text-xl font-bold mt-2 number">999</h2>
+                <p class="btn w-[30%] rounded-full p-3 font-light bg-[rgba(65,255,107,0.1)] text-sm mt-2">Ambulance</p>
+                <div class="flex gap-3 items-center mt-2">
+                    <button class="btn w-[50%] copy-item">
+                        <i class="fa-regular fa-copy"></i>copy</button>
+                    <button id="call-button" class="call-button flex btn w-[50%] items-center bg-[#00A63E] rounded-lg">
+                        <i class="fa-solid fa-phone text-white"></i><span class="text-white ml-2">Call</span></button>
+                </div>
+            </div>
+            
+            
+        </div>
+        <div class="shadow-md shadow-slate-300 w-[25%] p-5">
+            <div class="flex justify-between items-center">
+                <div class="flex gap-2 items-center">
+                    <i class="fa-regular fa-clock"></i>
+                    <h4>Call History</h4>
+                </div>
+                <button id="clear-history" class="btn bg-green-500 rounded-full text-white p-6">Clear</button>
+            </div>
+            <div id="show-history" class="show-history">
+                
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
